@@ -1,1 +1,107 @@
-[{"fecha": "2026-11-11", "titulo": "Alerta farmacéutica: retiro voluntario de un lote de antibiótico (registro F-23170)", "detalle": "Lote 253052155, vence 11/2028, estuche de 50 frascos ampolla", "registro": "F-23170/26", "url": "https://www.t13.cl/noticia/nacional/isp-comunica-alerta-farmaceutica-por-defecto-antibiotico-advierte-consecuencias-11-11-2026"}, {"fecha": "2026-11-16", "titulo": "Alertas 35/26 y 36/26: retiro de series de lorazepam y ondansetrón inyectables", "detalle": "Retiro del mercado de series específicas de dos medicamentos inyectables", "registro": "", "url": "https://www.radioagricultura.cl/noticias/nacional/isp-alerta-retiro-medicamentos-lorazepam-ondansetron_20261116/"}, {"fecha": "2026-12-01", "titulo": "Alerta 37/26: retiro del mercado de cloruro de sodio solución inyectable 0,9% (Laboratorio Sanderson)", "detalle": "El lote debe consultarse en la alerta oficial del ISP", "registro": "", "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-37-26-del-producto-farmaceutico-cloruro-de-sodio-solucion-inyectable-09-de-laboratorio-sanderson-spa/"}, {"fecha": "2026-12-01", "titulo": "Alerta 38/26: retiro del mercado de Amlipros 10/40 comprimidos recubiertos (Ascend Laboratories)", "detalle": "El lote debe consultarse en la alerta oficial del ISP", "registro": "F-24519/24", "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n38-26-del-producto-farmaceutico-amlipros-10-40-comprimidos-recubiertos-de-ascend-laboratories-spa/"}, {"fecha": "2026-12-01", "titulo": "Alerta 39/26: retiro del mercado de cefazolina polvo para solución inyectable 1 g (Difem Laboratorios)", "detalle": "El lote debe consultarse en la alerta oficial del ISP", "registro": "", "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n39-26-del-producto-farmaceutico-cefazolina-polvo-para-solucion-inyectable-1-g-de-difem-laboratorios-s-a/"}, {"fecha": "2026-12-04", "titulo": "Alerta 40/26: retiro del mercado de ketorolaco trometamina inyectable 30 mg/1 mL (Flexing Chile)", "detalle": "Lote KET226009, vence 04/2029; partícula extraña dentro de una ampolla cerrada. Retiro instruido por el ISP", "registro": "F-28387/24", "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-40-26-del-producto-farmaceutico-ketorolaco-trometamina-solucion-inyectable-30-mg-1-ml-de-flexing-chile-spa/"}, {"fecha": "2026-12-10", "titulo": "Alerta 42/26: retiro del mercado de ketorolaco trometamina inyectable 30 mg/1 mL (Flexing Chile)", "detalle": "El lote debe consultarse en la alerta oficial del ISP", "registro": "F-28387/24", "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-42-26-del-producto-farmaceutico-ketorolaco-trometamina-solucion-inyectable-30mg-1-ml-de-flexing-chile-spa/"}, {"fecha": "2026-12-29", "titulo": "Alerta 45/26: retiro voluntario de omeprazol liofilizado para solución inyectable 40 mg (BPH SpA)", "detalle": "Serie 202062032, vence 03/2029, caja de 50 frascos ampolla; fragmento de vidrio dentro de un frasco sellado. Fabricante Reyoung Pharmaceutical (China)", "registro": "F-28167/24", "url": "https://www.meganoticias.cl/nacional/539737-isp-retiro-omeprazol-inyectable-trozo-vidrio-alerta-farmaceutica-29-12-2026.html"}, {"fecha": "2026-12-29", "titulo": "Alerta ISP: retiro del mercado de propofol emulsión inyectable 200 mg/20 mL", "detalle": "Lote N018F25, vence 05/2027; cuerpo extraño metálico gris dentro de una ampolla. Laboratorio no informado en las fuentes", "registro": "", "url": "https://www.13.cl/programas/noticias-13/salud/isp-emite-alerta-por-defectos-en-omeprazol-y-propofol-ordena-retirar"}]
+[
+ {
+  "fecha": "2026-11-04",
+  "titulo": "Nota informativa de farmacovigilancia: actualiza información de seguridad asociada a hidroxietil almidón e indica medidas de control",
+  "detalle": "Publicada por el ISP",
+  "registro": "",
+  "url": "https://www.ispch.gob.cl/alerta/nota-informativa-de-farmacovigilancia-actualiza-informacion-de-seguridad-asociada-a-hidroxietil-almidon-e-indica-medidas-de-control/"
+ },
+ {
+  "fecha": "2026-11-10",
+  "titulo": "Alerta 34/26: retiro del mercado de cefazolina polvo para solucion inyectable 1 g (DIFEM LABORATORIOS S.A)",
+  "detalle": "Publicada por el ISP",
+  "registro": "",
+  "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n34-26-del-producto-farmaceutico-cefazolina-polvo-para-solucion-inyectable-1-g-de-difem-laboratorios-s-a/"
+ },
+ {
+  "fecha": "2026-11-11",
+  "titulo": "Alerta farmacéutica: retiro voluntario de un lote de antibiótico (registro F-23170)",
+  "detalle": "Lote 253052155, vence 11/2028, estuche de 50 frascos ampolla",
+  "registro": "F-23170/26",
+  "url": "https://www.t13.cl/noticia/nacional/isp-comunica-alerta-farmaceutica-por-defecto-antibiotico-advierte-consecuencias-11-11-2026"
+ },
+ {
+  "fecha": "2026-11-16",
+  "titulo": "Alertas 35/26 y 36/26: retiro de series de lorazepam y ondansetrón inyectables",
+  "detalle": "Retiro del mercado de series específicas de dos medicamentos inyectables",
+  "registro": "",
+  "url": "https://www.radioagricultura.cl/noticias/nacional/isp-alerta-retiro-medicamentos-lorazepam-ondansetron_20261116/"
+ },
+ {
+  "fecha": "2026-11-16",
+  "titulo": "ALERTA DE PRODUCTOS FARMACÉUTICOS SIN REGISTRO / FALSIFICADOS: ALERTA A LA COMUNIDAD SOBRE EL PRODUCTO COMERCIALIZADO COMO: DARZALEX 400 mg / 20 mL",
+  "detalle": "Publicada por el ISP",
+  "registro": "",
+  "url": "https://www.ispch.gob.cl/alerta/alerta-de-productos-farmaceuticos-sin-registro-falsificados-alerta-a-la-comunidad-sobre-el-producto-comercializado-como-darzalex-400-mg-20-ml/"
+ },
+ {
+  "fecha": "2026-11-17",
+  "titulo": "Nota informativa de farmacovigilancia: agonistas del receptor de glp-1 y riesgo de neuropatía óptica isquémica anterior no arterítica (noiana/naion)",
+  "detalle": "Publicada por el ISP",
+  "registro": "",
+  "url": "https://www.ispch.gob.cl/alerta/nota-informativa-de-farmacovigilancia-agonistas-del-receptor-de-glp-1-y-riesgo-de-neuropatia-optica-isquemica-anterior-no-arteritica-noiana-naion/"
+ },
+ {
+  "fecha": "2026-11-30",
+  "titulo": "Nota informativa de farmacovigilancia: anticoagulantes orales y riesgo de sangrado uterino anormal y ruptura esplénica atraumática",
+  "detalle": "Publicada por el ISP",
+  "registro": "",
+  "url": "https://www.ispch.gob.cl/alerta/nota-informativa-de-farmacovigilancia-anticoagulantes-orales-y-riesgo-de-sangrado-uterino-anormal-y-ruptura-esplenica-atraumatica/"
+ },
+ {
+  "fecha": "2026-12-01",
+  "titulo": "Alerta 37/26: retiro del mercado de cloruro de sodio solución inyectable 0,9% (Laboratorio Sanderson)",
+  "detalle": "El lote debe consultarse en la alerta oficial del ISP",
+  "registro": "",
+  "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-37-26-del-producto-farmaceutico-cloruro-de-sodio-solucion-inyectable-09-de-laboratorio-sanderson-spa/"
+ },
+ {
+  "fecha": "2026-12-01",
+  "titulo": "Alerta 38/26: retiro del mercado de Amlipros 10/40 comprimidos recubiertos (Ascend Laboratories)",
+  "detalle": "El lote debe consultarse en la alerta oficial del ISP",
+  "registro": "F-24519/24",
+  "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n38-26-del-producto-farmaceutico-amlipros-10-40-comprimidos-recubiertos-de-ascend-laboratories-spa/"
+ },
+ {
+  "fecha": "2026-12-01",
+  "titulo": "Alerta 39/26: retiro del mercado de cefazolina polvo para solución inyectable 1 g (Difem Laboratorios)",
+  "detalle": "El lote debe consultarse en la alerta oficial del ISP",
+  "registro": "",
+  "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n39-26-del-producto-farmaceutico-cefazolina-polvo-para-solucion-inyectable-1-g-de-difem-laboratorios-s-a/"
+ },
+ {
+  "fecha": "2026-12-04",
+  "titulo": "Alerta 40/26: retiro del mercado de ketorolaco trometamina inyectable 30 mg/1 mL (Flexing Chile)",
+  "detalle": "Lote KET226009, vence 04/2029; partícula extraña dentro de una ampolla cerrada. Retiro instruido por el ISP",
+  "registro": "F-28387/24",
+  "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-40-26-del-producto-farmaceutico-ketorolaco-trometamina-solucion-inyectable-30-mg-1-ml-de-flexing-chile-spa/"
+ },
+ {
+  "fecha": "2026-12-10",
+  "titulo": "Alerta 42/26: retiro del mercado de ketorolaco trometamina inyectable 30 mg/1 mL (Flexing Chile)",
+  "detalle": "El lote debe consultarse en la alerta oficial del ISP",
+  "registro": "F-28387/24",
+  "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-42-26-del-producto-farmaceutico-ketorolaco-trometamina-solucion-inyectable-30mg-1-ml-de-flexing-chile-spa/"
+ },
+ {
+  "fecha": "2026-12-28",
+  "titulo": "Alerta 43/26: retiro del mercado de propofol emulsión inyectable 200 mg/20 mL (NEOETHICALS CHILE S.P.A)",
+  "detalle": "Publicada por el ISP",
+  "registro": "",
+  "url": "https://www.ispch.gob.cl/alerta/alerta-de-retiro-del-mercado-n-43-26-del-producto-farmaceutico-propofol-emulsion-inyectable-200-mg-20-ml-de-neoethicals-chile-s-p-a/"
+ },
+ {
+  "fecha": "2026-12-28",
+  "titulo": "Nota informativa de farmacovigilancia: tiopurinas (azatioprina, 6-mercaptopurina y 6- tioguanina) y riesgo de colestasis intrahepática del embarazo",
+  "detalle": "Publicada por el ISP",
+  "registro": "",
+  "url": "https://www.ispch.gob.cl/alerta/nota-informativa-de-farmacovigilancia-tiopurinas-azatioprina-6-mercaptopurina-y-6-tioguanina-y-riesgo-de-colestasis-intrahepatica-del-embarazo/"
+ },
+ {
+  "fecha": "2026-12-29",
+  "titulo": "Alerta 45/26: retiro voluntario de omeprazol liofilizado para solución inyectable 40 mg (BPH SpA)",
+  "detalle": "Serie 202062032, vence 03/2029, caja de 50 frascos ampolla; fragmento de vidrio dentro de un frasco sellado. Fabricante Reyoung Pharmaceutical (China)",
+  "registro": "F-28167/24",
+  "url": "https://www.meganoticias.cl/nacional/539737-isp-retiro-omeprazol-inyectable-trozo-vidrio-alerta-farmaceutica-29-12-2026.html"
+ }
+]

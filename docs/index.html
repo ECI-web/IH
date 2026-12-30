@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Intelligence Health</title>
+<title>Intelligence Health</title><meta name="description" content="Registros sanitarios de medicamentos vigentes en Chile: laboratorios, principios activos, alertas y vencimientos. Se actualiza todos los días."><meta property="og:type" content="website"><meta property="og:locale" content="es_CL"><meta property="og:title" content="Intelligence Health"><meta property="og:description" content="Registros sanitarios de medicamentos vigentes en Chile: laboratorios, principios activos, alertas y vencimientos. Se actualiza todos los días."><meta property="og:url" content="https://eci-web.github.io/IH/"><meta property="og:image" content="https://eci-web.github.io/IH/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#0a0b0d"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="IH"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="iconos/icono-192.png"><link rel="apple-touch-icon" href="iconos/icono-180.png">
 <script src="puente.js"></script>
 <meta name="claude:search" content="Terminal ejecutivo interactivo de inteligencia de mercado farmacéutico chileno, con manual guiado, búsqueda que filtra toda la plataforma y mapa de oportunidades ampliable sobre los registros sanitarios vigentes del ISP. Dashboard con registros, moléculas, áreas ATC, crecimiento y mapa de oportunidades, alertas inteligentes de competidores, ranking y perfil de laboratorios, comparación lado a lado de dos laboratorios, seguimiento de moléculas, vencimientos, formas farmacéuticas, altas y bajas, top 100 corporaciones e informe semanal descargable en PDF. Estilo de terminal financiero oscuro, denso, con acentos ámbar.">
@@ -348,8 +348,8 @@ html.m .stack thead{display:none}html.m .stack tr{display:grid;padding:6px 0;bor
    <div class="pn s6"><h3>Nuevos registros por área</h3><div class="hb" id="i-atc"></div></div>
    <div class="pn s6"><h3>Laboratorios más activos</h3><div class="hb" id="i-emp"></div></div>
    <div class="pn s12"><h3>Detalle de la semana</h3><div class="scroll"><table class="stack"><thead><tr><th>Registro</th><th>Producto</th><th>Molécula</th><th>Laboratorio</th><th>Área</th><th>Señal</th></tr></thead><tbody id="i-tb"></tbody></table></div></div>
-   <div class="pn s6"><h3>Recibir este informe</h3><div class="sub">Configura correo, laboratorios, áreas y frecuencia en <a href="#vigilancia" style="color:var(--amb)">Mi vigilancia</a>.</div></div>
-   <div class="pn s6"><h3>Ventas</h3><div class="sub">El ISP no publica ventas. La referencia de ventas por corporación viene de IQVIA (MAT jun-26) en Top 100. Ventas por producto quedan para una fuente adicional (IQVIA producto, Mercado Público o CENABAST).</div></div>
+   <div class="pn s6"><h3>Personalizar</h3><div class="sub">Elige los laboratorios, áreas y alertas que sigues en <a href="#vigilancia" style="color:var(--amb)">Mi vigilancia</a>.</div></div>
+   <div class="pn s6"><h3>Ventas</h3><div class="sub">El ISP no publica ventas. Esta versión no incluye ventas.</div></div>
   </div>
  </section>
 
@@ -811,7 +811,7 @@ const MAN=[
  ['dashboard','#d-hm','Portafolio por área y laboratorio','Los 100 mayores laboratorios y en qué áreas tienen su portafolio. Más oscuro = más peso.',['Toca una celda para ver sus registros en esa área.','Toca el nombre para abrir el perfil del laboratorio.']],
  ['oportunidades','#o-ch','Mapa de oportunidades','Cada burbuja es un subgrupo terapéutico. Arriba a la izquierda (ámbar) = mercados dinámicos con pocos competidores.',['Arrastra sobre el gráfico para hacer zoom; "Zoom zona competida" amplía las burbujas azules.','"Ver como laboratorio" pinta los espacios donde ese laboratorio aún no está.','El ranking de la derecha ordena por oportunidad.']],
  ['alertas','#a-mx','Alertas','La matriz de 17 alertas con prioridad y frecuencia. Toca una para ver solo sus eventos.',['Crítica en rojo, Alta en ámbar, Media en azul.','"Mi vigilancia" muestra solo lo que configuraste; "Todo el mercado" muestra todo.']],
- ['vigilancia','#c-me','Mi vigilancia','Configura tu compañía, los laboratorios que sigues, tus áreas prioritarias, qué alertas recibes y cada cuánto llega el informe.',['La suscripción es voluntaria: actívala con tu correo y elimínala cuando quieras.','"Copiar configuración" la deja lista para pegar en un correo.','Con un correo guardado, recibes el informe en la frecuencia elegida.']],
+ ['vigilancia','#c-me','Mi vigilancia','Configura tu compañía, los laboratorios que sigues, tus áreas prioritarias y las alertas que quieres ver.',['Tu configuración queda guardada solo en este navegador.','"Copiar configuración" la deja lista para pegar en un correo.']],
  ['laboratorios','#l-sel','Laboratorios','Ranking de todos los laboratorios y el perfil completo de cada uno: posición, evolución, áreas, oportunidades, especialización, antigüedad, formas, exclusivas, vencimientos, bajas y suspendidos.',['Elige un laboratorio arriba o tócalo en el ranking.']],
  ['comparar','#cp-kv','Comparar dos laboratorios','Elige tu compañía y un competidor para verlos lado a lado: indicadores, áreas en espejo, moléculas en común, altas por mes, vencimientos y dónde puede entrar cada uno.',['El valor resaltado es el mejor de cada fila.','«Dónde puede entrar A» lista moléculas poco competidas que tiene el otro y tú no.','Toca cualquier molécula o barra para ver el detalle.']],
  ['top100','#t-hm2','Top 100 corporaciones','Las 100 corporaciones con registros y mayor venta (IQVIA): en qué áreas registran, por año, mes o semana, en grupo o una por una.',['Toca una corporación para verla sola.','Exporta el informe a Excel.']],
@@ -1234,6 +1234,6 @@ renderComp=(...a)=>withData(FULL,()=>VIEWS.renderComp(...a));renderDash=wrapV('r
 load().catch(e=>{console.error(e);$('#loading').textContent='No se pudo cargar la base. Recarga la página.'});
 }
 </script>
-<script src="pwa.js"></script>
+<script src="acerca.js"></script><script src="pwa.js"></script>
 </body>
 </html>
