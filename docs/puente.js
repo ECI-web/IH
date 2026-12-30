@@ -1,5 +1,5 @@
 /* Versión pública: la unión se lee de la otra aplicación y se oculta lo que necesita servidor propio. */
 { const F = window.fetch.bind(window), I = new URL('../IH-Importaciones/', location.href).href;
-  window.fetch = async (u, o) => { if (u !== 'data/union.json') return F(u, o); const r = await F(I + 'data/union.json'); return r.ok ? new Response(JSON.stringify({...await r.json(), web: I})) : r; };
+  window.fetch = async (u, o) => { if (String(u).startsWith('data/importaciones/')) return F(I + 'data/' + u.slice(19)); if (u !== 'data/union.json') return F(u, o); const r = await F(I + 'data/union.json'); return r.ok ? new Response(JSON.stringify({...await r.json(), web: I})) : r; };
   window.claude = {use: async n => n == 'downloads' ? {save: async ({filename, data}) => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([data])); a.download = filename; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60000); }} : null}; }
 addEventListener('DOMContentLoaded', () => { for (const [q, c] of [['#sub-mail', '.fld'], ['#c-freq', '.fld'], ['#priv-open2', 'a'], ['#askq', '.ask,.fld,.pn']]) { const e = document.querySelector(q)?.closest(c); if (e) e.style.display = 'none'; } const f = document.querySelector('.foot span'); if (f) f.textContent = 'Intelligence Health · Fuente: registros sanitarios públicos del ISP de Chile.'; });
