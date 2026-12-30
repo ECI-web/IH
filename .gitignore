@@ -1,0 +1,15 @@
+__pycache__/
+.DS_Store
+*.pkl
+*.xls
+*.tmp
+*.anterior
+.ih/
+privado/
+.env
+config.json
+corporaciones.json
+corp_manual.json
+enlace_privado.json
+iqvia.json
+base_maestra_*

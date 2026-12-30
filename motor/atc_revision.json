@@ -1,0 +1,276 @@
+{
+"nota": "Clasificación ATC revisada manualmente (OMS). Se aplica solo a registros que el clasificador automático dejó sin código. 'registros' usa el número base sin el sufijo /AA, para que sobreviva a las renovaciones.",
+"principios": {
+"sodio": "A06AG01",
+"hialuronato": "S01XA20",
+"racepinefrina": "R03AA01",
+"aceite de higado de bacalao + clorocarvacrol": "C05AX",
+"acido dehidrocolico": "A05AA",
+"eugenol": "A01AD",
+"potasio nitrato + sodio": "A01AA",
+"certolizumab": "L04AB05",
+"bencidamina": "A01AD02",
+"azufre": "D10AB02",
+"serrapeptasa": "M09AB",
+"datopotamab deruxtecan": "L01FX",
+"de bario": "V08BA01",
+"bepotastina": "S01GX",
+"clesrovimab": "J06BD",
+"icodextrina": "B05DB",
+"complejo coagulante anti-inhibidor del factor viii": "B02BD03",
+"ovoalbumina": "B03AB",
+"fexuprazan": "A02BX",
+"hidroxiurea": "L01XX05",
+"gelatina": "B05AA06",
+"isoproterenol": "C01CA02",
+"avacincaptad": "S01XA",
+"metildopa": "C02AB01",
+"mivacurio": "M03AC10",
+"n-acetilcisteina": "R05CB01",
+"eptacog alfa": "B02BD08",
+"sodio cromoglicato": "S01GX01",
+"peginterferon alfa - 2a": "L03AB11",
+"inhibidor de la alfa 1 proteinasa humana": "B02AB02",
+"estroncio ranelato": "M05BX03",
+"epoetina beta": "B03XA01",
+"fenproporex": "A08AA",
+"omaveloxolona": "N07XX",
+"l-asparaginasa": "L01XX02",
+"subsalicilato de bismuto": "A07BB",
+"sacituzumab-govitecan": "L01FX",
+"verde indocianina": "V04CX01",
+"dornasa alfa": "R05CB13",
+"foscarbidopa + foslevodopa": "N04BA07",
+"estreptozocina": "L01AD04"
+},
+"registros": {
+"B-936": [
+"B01AD02",
+"Alteplasa"
+],
+"F-28783": [
+"V07AB",
+"Agua para inyectables"
+],
+"B-1780": [
+"B02BD04",
+"Factor IX de coagulación humano"
+],
+"B-1779": [
+"B02BD04",
+"Factor IX de coagulación humano"
+],
+"B-123": [
+"B05BA01",
+"Aminoácidos"
+],
+"FX-204": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"B-1280": [
+"B02BC",
+"Fibrinógeno + trombina (sellante de fibrina)"
+],
+"B-1279": [
+"B02BC",
+"Fibrinógeno + trombina (sellante de fibrina)"
+],
+"B-1142": [
+"A07FA",
+"Lactobacillus (probiótico)"
+],
+"B-1143": [
+"A07FA",
+"Lactobacillus (probiótico)"
+],
+"FX-325": [
+"S01ED51",
+"Brimonidina + Timolol"
+],
+"FX-102": [
+"M01AX",
+"Glucosamina (combinación)"
+],
+"FX-147": [
+"M01AX",
+"Glucosamina (combinación)"
+],
+"FX-208": [
+"M01AX",
+"Glucosamina (combinación)"
+],
+"FX-228": [
+"N06DA02",
+"Donepecilo"
+],
+"B-2162": [
+"G03GA09",
+"Corifolitropina alfa"
+],
+"B-1850": [
+"B02BD02",
+"Factor VIII de coagulación humano"
+],
+"B-1849": [
+"B02BD02",
+"Factor VIII de coagulación humano"
+],
+"FX-98": [
+"L03AX13",
+"Glatiramer"
+],
+"FX-254": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-256": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-260": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-5": [
+"D02AB",
+"Óxido de zinc (protector cutáneo)"
+],
+"B-2019": [
+"J06BB01",
+"Inmunoglobulina anti-D"
+],
+"FX-275": [
+"S01EE01",
+"Latanoprost"
+],
+"FX-307": [
+"S01EE01",
+"Latanoprost"
+],
+"FX-195": [
+"S01EE01",
+"Latanoprost"
+],
+"FX-308": [
+"S01EE01",
+"Latanoprost"
+],
+"FX-213": [
+"S01ED51",
+"Latanoprost + Timolol"
+],
+"FX-309": [
+"S01ED51",
+"Latanoprost + Timolol"
+],
+"FX-68": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-81": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-6": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-3": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-25": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"B-791": [
+"B02BD02",
+"Factor VIII de coagulación humano"
+],
+"B-441": [
+"B02BD02",
+"Factor VIII de coagulación humano"
+],
+"B-2321": [
+"G03GA08",
+"Coriogonadotropina alfa"
+],
+"FX-140": [
+"A11GA01",
+"Ácido ascórbico (vitamina C)"
+],
+"FX-240": [
+"A11GA01",
+"Ácido ascórbico (vitamina C)"
+],
+"FX-172": [
+"A11GA01",
+"Ácido ascórbico (vitamina C)"
+],
+"FX-119": [
+"A11GA01",
+"Ácido ascórbico (vitamina C)"
+],
+"FX-37": [
+"L04AD02",
+"Tacrolimus"
+],
+"FX-38": [
+"L04AD02",
+"Tacrolimus"
+],
+"FX-201": [
+"D01BA02",
+"Terbinafina"
+],
+"FX-29": [
+"N05BA12",
+"Alprazolam"
+],
+"FX-58": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-59": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-62": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-64": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-56": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+],
+"FX-77": [
+"N02BE01",
+"Paracetamol"
+],
+"FX-60": [
+"N02BE01",
+"Paracetamol"
+],
+"FX-57": [
+"N02BE01",
+"Paracetamol"
+],
+"F-12921": [
+"B05XC",
+"Vitaminas liposolubles"
+],
+"FX-199": [
+"L04AD02",
+"Tacrolimus"
+],
+"FX-322": [
+"N02BE51",
+"Paracetamol (combinación antigripal)"
+]
+}
+}
